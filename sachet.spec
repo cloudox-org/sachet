@@ -4,8 +4,8 @@
 
 Name:    sachet
 Version: 0.3.1
-Release: 1%{?dist}
-Summary: SMS alerts for Prometheus Alertmanager.
+Release: 2%{?dist}
+Summary: SMS alerts for Prometheus Alertmanager
 License: BSD
 URL:     https://github.com/messagebird/sachet
 
@@ -58,5 +58,8 @@ exit 0
 %config(noreplace) %attr(640, -, %{group})%{_sysconfdir}/prometheus/%{name}.yml
 
 %changelog
-* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 0.3.1
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.3.1-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Wed Jun 10 2026 Ivan Garcia <igarcia@cloudox.org> - 0.3.1-1
 - Initial packaging for the 0.3.1 branch
